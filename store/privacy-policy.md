@@ -24,4 +24,4 @@ Notes saved to Baalda are governed by Baalda's own terms and privacy policy.
 The data handled by this extension is used solely to provide its single purpose: saving the pages you choose to your Baalda vault. It is not sold, not used for advertising, not used to determine creditworthiness, and not transferred for any other purpose. This complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
 
 ## Contact
-Questions: [YOUR CONTACT EMAIL]
+Questions: antpstevens@gmail.com

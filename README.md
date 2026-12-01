@@ -95,7 +95,7 @@ It also works in other Chromium browsers, such as Edge, Brave and Arc.
 - There are no analytics, tracking or remote code.
 - The extension reads a page **only when you ask it to clip that page**.
 
-Read the full policy in [`store/privacy-policy.md`](store/privacy-policy.md). You can revoke access at any time by deleting the token in Baalda.
+Read the full [privacy policy](https://antpstevens-cmd.github.io/baalda-chrome-clipper/privacy-policy.html). You can revoke access at any time by deleting the token in Baalda.
 
 ## How it works
 
