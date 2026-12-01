@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><title>Clip to Baalda</title></head>
+<body class="popup"><div class="wrap">
+  <header><img src="icons/icon32.png" alt=""><h1>Clip to Baalda</h1><span id="mode" class="pill" hidden></span><a href="options.html" target="_blank">Settings</a></header>
+  <div id="setup" hidden>
+    <p class="hint">Connect the clipper to your vault first: add your Baalda MCP token and choose a vault.</p>
+    <div class="actions"><button class="primary" id="openOptions">Open settings</button></div>
+  </div>
+  <div id="form" hidden>
+    <label for="title">Title</label>
+    <input id="title">
+    <div class="row">
+      <div><label for="folder">Folder</label><input id="folder"></div>
+      <div><label for="tags">Tags</label><input id="tags" placeholder="clippings, ai"></div>
+    </div>
+    <label for="body">Content <span id="count" style="text-transform:none;font-weight:400"></span></label>
+    <textarea id="body" rows="12"></textarea>
+    <div class="actions"><button class="primary" id="save">Save to Baalda</button></div>
+  </div>
+  <div id="status" class="status"></div>
+</div>
+<script type="module" src="popup.js"></script>
+</body></html>

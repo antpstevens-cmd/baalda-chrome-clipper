@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><title>Clipper for Baalda settings</title></head>
+<body><div class="wrap options">
+  <header><img src="icons/icon48.png" alt="" style="width:28px;height:28px"><h1>Clipper for Baalda settings</h1></header>
+  <p class="hint">Create a token in the Baalda desktop app under Vault Settings → MCP → Create token. It starts with <code>mcp_</code> and is stored only in this browser.</p>
+
+  <label for="token">Baalda MCP token</label>
+  <input id="token" type="password" placeholder="mcp_…" autocomplete="off">
+
+  <label for="server">Baalda server</label>
+  <input id="server" placeholder="https://api.baalda.com">
+
+  <div class="actions"><button id="connect">Connect and load vaults</button></div>
+
+  <label for="vault">Vault</label>
+  <select id="vault"><option value="">Connect first</option></select>
+
+  <div class="row">
+    <div><label for="folder">Default folder</label><input id="folder" placeholder="HUMAN/Clippings"></div>
+    <div><label for="tags">Default tags</label><input id="tags" placeholder="clippings"></div>
+  </div>
+  <p class="hint">The folder must already exist in the vault.</p>
+
+  <div class="actions"><button class="primary" id="save">Save settings</button></div>
+  <div id="status" class="status"></div>
+  <p class="hint" style="margin-top:24px">Unofficial community extension, not made or endorsed by Baalda. Your token and clips go only to the Baalda server above; nothing is sent anywhere else.</p>
+</div>
+<script type="module" src="options.js"></script>
+</body></html>

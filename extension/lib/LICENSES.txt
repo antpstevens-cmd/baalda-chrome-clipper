@@ -1,0 +1,4 @@
+Bundled third-party libraries:
+- Readability.js (Mozilla) 0.5.0 - Apache License 2.0
+- Turndown 7.2.0 - MIT License
+- turndown-plugin-gfm 1.0.2 - MIT License
